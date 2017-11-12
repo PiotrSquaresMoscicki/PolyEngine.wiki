@@ -24,4 +24,9 @@ I'm not going to explain how Git works but there is very simple tool that allows
 
 ![](https://github.com/PiotrMoscicki/PolyEngine/blob/Wiki/Wiki/Sourcetree/4_Open%20in%20VS.png)
 
-6. As You open solution will probably ask You if You want to upgrade project files. You to not want to do this because it would cause problems when merging pull requests to 
+6. As You open solution will probably ask You if You want to upgrade project files. You to not want to do this because it would cause problems when merging pull requests to main repository.
+
+![](https://github.com/PiotrMoscicki/PolyEngine/blob/Wiki/Wiki/Sourcetree/5_No%20Upgrade.png)
+
+## Congratulations
+Now you can get to the next part of the tutorial.
